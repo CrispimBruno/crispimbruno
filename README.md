@@ -40,7 +40,7 @@ Também possuo nível intermediário de inglês, sou medalhista de bronze na Can
 <div>
 <details>
 <summary><img height="20" alt="SVG" src="img/spotify.gif"/> Cripim's Spotify Data</summary>
-<img src="https://data-card-for-spotify.herokuapp.com/api/card?user_id=22lih5eniohc7dawfxohlo7wy" alt="Data Card for Spotify"/>
+<img src="" alt="Data Card for Spotify"/>
 </details>
 </div>
 
