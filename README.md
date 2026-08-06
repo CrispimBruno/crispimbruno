@@ -51,7 +51,7 @@ Também possuo nível intermediário de inglês, sou medalhista de bronze na Can
 </tr>
 <tr>
 <td>
-<img alt="Spotify" width="200px" height="270px" src="[https://spotify-github-profile.kittinanx.com/api/view?uid=31rhts7hk7ntbsmwc65qz7wb6sa4&cover_image=true&theme=default&show_offline=false&background_color=121212&interchange=false](https://camo.githubusercontent.com/5623a8ac851c5098b5b895986e5c5f9b4d01b96034116843f2936e8d44d00f23/68747470733a2f2f6a6f616f7061756c6f6172616d756e692e6769746875622e696f2f696d6167652f73706f746966792e7376673f763d312663623d31)"/>
+<img alt="Spotify" width="200px" height="270px" src="img/spotfyStyle.png"/>
 </td>
 <td>
 <img alt="Spotify list" width="200px" height="270px" src="https://spotify-recently-played-readme.vercel.app/api?user=31rhts7hk7ntbsmwc65qz7wb6sa4&count=10"/>
