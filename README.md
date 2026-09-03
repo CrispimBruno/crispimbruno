@@ -18,7 +18,7 @@
       Me chamo <strong>Crispim Bruno</strong>, sou estudante do 1º período de Engenharia de Software na <strong>PUC Coração Eucarístico</strong> e estou começando minha jornada no desenvolvimento de software. Tenho interesse em Python, tecnologia e no universo geek, sempre buscando aprender coisas novas e evoluir como programador. 🚀
     </p>
     <p>
-      Também possuo nível intermediário de inglês, sou medalhista de bronze na Canguru de Matemática e recebi menção honrosa na OBMEP. 🏆
+      Também possuo nível intermediário de inglês, sou medalhista de bronze na Canguru de Matemática, medalhista de bronze na OBMEP 2024 e recebi menção honrosa na OBMEP 2024. 🏆
     </p>
   </div>
   
