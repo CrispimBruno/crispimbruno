@@ -40,13 +40,29 @@
 <br>
 
 <table>
-<tr>
-  <td align="center" colspan="2">⏱️ <a href="https://wakatime.com/@crispimbruno"><strong>WakaTime Stats</strong></a></td>
-</tr> 
-<tr>
-  <td><img src="https://helio-github-stats.vercel.app/api/wakatime?username=crispimbruno&custom_title=WakaTime+Stats&card_width=466&line_height=25&layout=compact&display_format=time&disable_animations=false&langs_count=22" alt="WakaTime Stats Compact" width="466" loading="lazy"/></td>
-  <td><img src="https://helio-github-stats.vercel.app/api/wakatime?username=crispimbruno&custom_title=WakaTime+Stats&card_width=466&line_height=25&layout=default&display_format=time&disable_animations=false&langs_count=12" alt="WakaTime Stats Default" width="466" loading="lazy"/></td>
-</tr>
+  <tr>
+    <td align="center" colspan="2">
+      ⏱️ <a href="https://wakatime.com/@crispimbruno">
+        <strong>WakaTime Stats</strong>
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <img
+        src="https://wakatime.com/share/@crispimbruno/15f2a02e-4ac6-4ab7-8907-bb0dbdde122d.svg"
+        alt="WakaTime Stats Compact"
+        width="466"
+      />
+    </td>
+    <td align="center">
+      <img
+        src="https://helio-github-stats.vercel.app/api/wakatime?username=crispimbruno&custom_title=WakaTime+Stats&card_width=466&line_height=25&layout=default&display_format=time&disable_animations=false&langs_count=12"
+        alt="WakaTime Stats Default"
+        width="466"
+      />
+    </td>
+  </tr>
 </table>
 
 <hr>
